@@ -1,0 +1,13 @@
+ID,Nome,Idade,Salario,Departamento,Data_Admissao,Faixa_Etária,Salario_Normalizado
+1,Ana,25.0,2500.0,RH,2018-05-10,Jovem Adulto,0.3472222222222222
+2,Bruno,30.0,3200.0,TI,2016-08-21,Adulto,0.4444444444444444
+3,Carlos,22.0,1800.0,Financeiro,2019-07-01,Jovem Adulto,0.25
+4,Diana,28.4,4100.0,RH,2017-09-15,Jovem Adulto,0.5694444444444444
+5,Eduardo,28.0,3200.0,TI,2020-03-12,Jovem Adulto,0.4444444444444444
+6,Fernanda,35.0,5000.0,Financeiro,2015-11-30,Adulto,0.6944444444444444
+7,Gabriel,40.0,7200.0,Financeiro,2013-06-25,Adulto,1.0
+8,Heloísa,23.0,3200.0,TI,2021-01-18,Jovem Adulto,0.4444444444444444
+9,Igor,28.4,2800.0,RH,,Jovem Adulto,0.3888888888888889
+10,Julia,29.0,3500.0,Financeiro,2019-12-05,Jovem Adulto,0.4861111111111111
+2,Bruno,30.0,3200.0,TI,2016-08-21,Adulto,0.4444444444444444
+3,Carlos,22.0,1800.0,Financeiro,2019-07-01,Jovem Adulto,0.25
